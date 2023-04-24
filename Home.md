@@ -4,3 +4,5 @@ Welcome to the Desenvolvimento-de-Sistemas-1 wiki!
 Especificação de caso de uso: [Especificação de caso de uso.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11064607/Especificacao.de.caso.de.uso.pdf)
  
 Diagrama de Classe: [DiagramaClasseDev.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11070421/DiagramaClasseDev.pdf)
+
+Diagrama de sequencia: [DiagramadeSequencia.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11311550/DiagramadeSequencia.pdf)
