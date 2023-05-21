@@ -6,3 +6,5 @@ Especificação de caso de uso: [Especificação de caso de uso.pdf](https://git
 Diagrama de Classe: [DiagramaClasseDev.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11070421/DiagramaClasseDev.pdf)
 
 Diagrama de sequencia: [DiagramadeSequencia.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11311550/DiagramadeSequencia.pdf)
+
+Diagrame de sequencia: [TG5.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11525657/TG5.pdf)
