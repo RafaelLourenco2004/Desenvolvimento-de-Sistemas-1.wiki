@@ -7,4 +7,4 @@ Diagrama de Classe: [DiagramaClasseDev.pdf](https://github.com/RafaelLourenco200
 
 Diagrama de sequencia: [DiagramadeSequencia.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11311550/DiagramadeSequencia.pdf)
 
-Diagrame de sequencia(TG5): [TG5.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11525657/TG5.pdf)
+Diagrame de sequencia(TG5): [TG5v2](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/assets/115298880/3a69346b-f9fc-4c32-a79b-3efe653e58d2)
