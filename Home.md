@@ -9,3 +9,4 @@ Diagrama de sequencia: [DiagramadeSequencia.pdf](https://github.com/RafaelLouren
 
 Diagrama de sequencia(TG5): [TG5v2.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11547505/TG5v2.pdf)
 
+Diagrama de classe(TG6): [TG6.pdf](https://github.com/RafaelLourenco2004/Desenvolvimento-de-Sistemas-1/files/11583014/TG6.pdf)
